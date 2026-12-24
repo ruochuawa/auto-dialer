@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 476" width="760" height="476" role="img" aria-label="自动拨号机结构图：脉冲送进计数器，计数值经过译码器变成单独的线，由与非门接成号码，再经过编码器和驱动芯片点亮数码管">
+<style>
+text{font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Noto Sans SC",sans-serif;fill:#1f2328}
+.t{font-size:17px;font-weight:600}.m{font-size:13px;font-family:Consolas,Menlo,monospace;fill:#4b5563}.n{font-size:14px;fill:#374151}
+.own{fill:#dbeafe;stroke:#2563eb;stroke-width:1.5}.dev{fill:#fff;stroke:#1f2328;stroke-width:2}.l{fill:none;stroke:#374151;stroke-width:2}
+</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#374151"/></marker></defs>
+<rect x="1" y="1" width="758" height="474" rx="14" fill="#f8fafc" stroke="#cbd5e1"/>
+<rect class="dev" x="24" y="22" width="22" height="16" rx="3"/>
+<text class="n" x="54" y="35" text-anchor="start">固定不变的部分</text>
+<rect class="own" x="184" y="22" width="22" height="16" rx="3"/>
+<text class="n" x="214" y="35" text-anchor="start">号码接在这里，换号码只改它</text>
+<rect class="dev" x="24" y="62" width="157" height="60" rx="8"/>
+<text class="t" x="102.5" y="88.0" text-anchor="middle">一秒一个脉冲</text>
+<text class="m" x="102.5" y="109.0" text-anchor="middle">NE555</text>
+<rect class="dev" x="209" y="62" width="157" height="60" rx="8"/>
+<text class="t" x="287.5" y="88.0" text-anchor="middle">数到第几位</text>
+<text class="m" x="287.5" y="109.0" text-anchor="middle">74161</text>
+<rect class="dev" x="394" y="62" width="342" height="60" rx="8"/>
+<text class="t" x="565.0" y="88.0" text-anchor="middle">数码管一：显示第几位</text>
+<text class="m" x="565.0" y="109.0" text-anchor="middle">7SEG-BCD</text>
+<path class="l" d="M181 92L207 92" marker-end="url(#a)"/>
+<path class="l" d="M366 92L392 92" marker-end="url(#a)"/>
+<rect class="dev" x="209" y="176" width="157" height="60" rx="8"/>
+<text class="t" x="287.5" y="202.0" text-anchor="middle">变成单独的线</text>
+<text class="m" x="287.5" y="223.0" text-anchor="middle">74HC138 x 2</text>
+<rect class="own" x="394" y="176" width="157" height="60" rx="8"/>
+<text class="t" x="472.5" y="202.0" text-anchor="middle">合并并翻转</text>
+<text class="m" x="472.5" y="223.0" text-anchor="middle">与非门</text>
+<rect class="dev" x="579" y="176" width="157" height="60" rx="8"/>
+<text class="t" x="657.5" y="202.0" text-anchor="middle">变回二进制</text>
+<text class="m" x="657.5" y="223.0" text-anchor="middle">4532</text>
+<path class="l" d="M287.5 122L287.5 174" marker-end="url(#a)"/>
+<text class="n" x="299.5" y="154" text-anchor="start">0 到 11</text>
+<path class="l" d="M366 206L392 206" marker-end="url(#a)"/>
+<path class="l" d="M551 206L577 206" marker-end="url(#a)"/>
+<rect class="dev" x="579" y="290" width="157" height="60" rx="8"/>
+<text class="t" x="657.5" y="316.0" text-anchor="middle">点亮七段</text>
+<text class="m" x="657.5" y="337.0" text-anchor="middle">74HC4511</text>
+<path class="l" d="M657.5 236L657.5 288" marker-end="url(#a)"/>
+<text class="n" x="669.5" y="268" text-anchor="start">低三位</text>
+<path class="l" d="M472.5 236L472.5 306L577 306" marker-end="url(#a)"/>
+<text class="n" x="484.5" y="299" text-anchor="start">最高位</text>
+<path class="l" d="M287.5 236L287.5 336L577 336" marker-end="url(#a)"/>
+<text class="n" x="299.5" y="329" text-anchor="start">数到 0 时熄灭</text>
+<rect class="dev" x="579" y="392" width="157" height="60" rx="8"/>
+<text class="t" x="657.5" y="418.0" text-anchor="middle">数码管二</text>
+<text class="m" x="657.5" y="439.0" text-anchor="middle">显示这一位的数字</text>
+<path class="l" d="M657.5 350L657.5 390" marker-end="url(#a)"/>
+</svg>

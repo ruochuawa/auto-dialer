@@ -1,0 +1,10 @@
+# 原始工程和报告里有真实号码和个人信息，防止误放进来
+*.pdsprj
+*.pdsbak
+*.doc
+*.docx
+*.pdf
+*.epro
+*.eprj
+*.zip
+*.hex
