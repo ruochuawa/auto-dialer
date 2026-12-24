@@ -1,5 +1,7 @@
 # 原始工程和报告里有真实号码和个人信息，防止误放进来
 *.pdsprj
+# 只放行第二版的模板，它的开关已经换成例子号码
+!v2/auto-dialer-v2.pdsprj
 *.pdsbak
 *.doc
 *.docx
@@ -8,3 +10,4 @@
 *.eprj
 *.zip
 *.hex
+__pycache__/
